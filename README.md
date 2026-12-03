@@ -1,11 +1,17 @@
 # Recipes
 
+[![BRIEF: Multi-Licensed](https://img.shields.io/badge/BRIEF-Multi--Licensed%20%7C%20Choose%20Track-007EC6?style=flat-square)](./BRIEF.md)
+
 Cook, Serve, Delicious! Recipes written in the Chef esoteric programming language:
 
 - [`TrintyCola.chef`](TrintyCola.chef)
 - [`nonalasagnarecipe.chef`](nonalasagnarecipe.chef)
 
 ## License
+
+> **SOURCE CODE DISCLOSURE NOTICE:**
+> - **Choose `MIT` or `Apache-2.0`:** You **CAN** use and modify this code **without showing your source code**.
+> - **Choose `GPL-3.0`:** You **MUST show your source code** if you modify, change, and distribute this software.
 
 This project is multi-licensed under **[MIT / Apache-2.0 / GPL-3.0]** (choose the track that fits your use case).
 
