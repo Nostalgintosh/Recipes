@@ -11,12 +11,12 @@
 > - **Choose `GPL-3.0`:** You **MUST show your source code** if you modify, change, and distribute this software.
 
 # BRIEF — Baseline Rights, Intent, & Explanation File
-**Spec Version:** BRIEF-1.0  
 **Project:** Recipes  
+**Document Revision:** [`4d386ce00a33`](https://github.com/Nostalgintosh/Recipes/tree/4d386ce00a3380e1deed6befc765a0bf054b7b4e)  
 **Copyright:** Copyright (c) 2026 Nostalgintosh  
 **Available License Tracks:** `MIT` | `Apache-2.0` | `GPL-3.0-only`  
 **SPDX Expression:** `MIT OR Apache-2.0 OR GPL-3.0-only`  
-**Governing Legal Text:** See `/licenses/` directory
+**Governing Legal Text:** [Repository notice](https://github.com/Nostalgintosh/Recipes/blob/4d386ce00a3380e1deed6befc765a0bf054b7b4e/LICENSE) | [MIT](https://github.com/Nostalgintosh/Recipes/blob/4d386ce00a3380e1deed6befc765a0bf054b7b4e/licenses/MIT.txt) | [Apache-2.0](https://github.com/Nostalgintosh/Recipes/blob/4d386ce00a3380e1deed6befc765a0bf054b7b4e/licenses/APACHE-2.0.txt) | [GPL-3.0-only](https://github.com/Nostalgintosh/Recipes/blob/4d386ce00a3380e1deed6befc765a0bf054b7b4e/licenses/GPL-3.0.txt)
 
 ---
 
